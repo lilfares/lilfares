@@ -1,6 +1,6 @@
 # Fares Hamza Alshehri
 
-Information Systems graduate from King Abdulaziz University (June 2026, GPA 4.17/5). Based in Taif, Saudi Arabia and immediately available for graduate IT, software development, business analysis and project coordination roles.
+Information Systems graduate from King Abdulaziz University (June 2026, GPA 4.17/5). Based in Jeddah, Saudi Arabia and immediately available for graduate IT, software development, business analysis and project coordination roles.
 
 ### Modkharat · Graduation project
 
